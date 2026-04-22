@@ -15,6 +15,49 @@ Validar o comportamento da busca de artigos do blog, garantindo que:
 
 ---
 
+### 🔹 Executar os testes
+
+#### ▶️ Modo interativo (interface gráfica)
+
+```bash
+npx cypress open
+```
+
+- Clique em `E2E Testing`
+- Escolha o navegador desejado
+- Selecione o teste `search.cy.js`
+
+---
+
+#### ⚡ Modo headless (terminal)
+
+```bash
+npx cypress run
+```
+
+---
+
+#### 🌐 Executar em navegador específico
+
+```bash
+npx cypress run --browser chrome
+```
+
+---
+
+## 📸 Evidências
+
+Após a execução dos testes, o Cypress gera automaticamente:
+
+- Screenshots (em caso de falha)
+- Logs detalhados no terminal
+
+Os arquivos podem ser encontrados na pasta:
+
+cypress/screenshots
+
+---
+
 ## 🚀 Tecnologias utilizadas
 
 - [Cypress](https://www.cypress.io/)
